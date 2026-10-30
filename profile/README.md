@@ -29,6 +29,9 @@ randomcontainers builds up-to-date container images for open-source software, st
 | [libheif](https://github.com/randomcontainers/libheif) | Converts HEIC and AVIF photos, and encodes images as HEIC or AVIF | libheif, ExifTool |
 | [libvips](https://github.com/randomcontainers/libvips) | Converts, resizes and makes thumbnails of images, including very large ones | libvips |
 | [gifsicle](https://github.com/randomcontainers/gifsicle) | Optimizes and edits GIF animations, and makes them from video | Gifsicle, FFmpeg |
+| [resvg](https://github.com/randomcontainers/resvg) | Renders SVG files to PNG, and converts SVG text to paths with usvg | resvg, usvg |
+| [librsvg](https://github.com/randomcontainers/librsvg) | Converts SVG files to PNG, PDF, PostScript and SVG | rsvg-convert |
+| [dcmtk](https://github.com/randomcontainers/dcmtk) | Reads, converts, compresses and renders DICOM medical images, and sends and receives them over the DICOM network protocol | DCMTK |
 
 ### PDF and documents
 
@@ -48,22 +51,29 @@ randomcontainers builds up-to-date container images for open-source software, st
 | [graphviz](https://github.com/randomcontainers/graphviz) | Draws graphs written in the DOT language | Graphviz |
 | [doxygen](https://github.com/randomcontainers/doxygen) | Generates documentation from comments in source code | Doxygen, Graphviz |
 | [sphinx](https://github.com/randomcontainers/sphinx) | Builds documentation from reStructuredText into HTML, LaTeX, ePub and man pages | Sphinx, Graphviz |
+| [mdbook](https://github.com/randomcontainers/mdbook) | Builds books and documentation sites from Markdown files, with search and a live preview server | mdBook |
 | [yamllint](https://github.com/randomcontainers/yamllint) | Checks YAML files for syntax errors and formatting problems | yamllint |
 | [check-jsonschema](https://github.com/randomcontainers/check-jsonschema) | Validates JSON, YAML and TOML files against a JSON Schema, with schemas for CI configuration | check-jsonschema |
+| [tombi](https://github.com/randomcontainers/tombi) | Formats and lints TOML files, with the Cargo.toml and pyproject.toml schemas built in | Tombi |
 | [jsonnet](https://github.com/randomcontainers/jsonnet) | Evaluates, formats and lints Jsonnet configuration | Jsonnet (Go implementation) |
 | [libxml2](https://github.com/randomcontainers/libxml2) | Checks, validates, formats and transforms XML files | libxml2, libxslt |
 | [codespell](https://github.com/randomcontainers/codespell) | Finds and fixes common misspellings in source code and documentation | codespell |
 | [typos](https://github.com/randomcontainers/typos) | Finds and fixes misspellings in source code, including words inside identifiers | typos |
 | [vale](https://github.com/randomcontainers/vale) | Checks prose in Markdown, HTML and code comments against your style rules (styles not included) | Vale |
 | [clang-format](https://github.com/randomcontainers/clang-format) | Formats C, C++, Java, JavaScript and other source code to a configured style | clang-format |
+| [djlint](https://github.com/randomcontainers/djlint) | Lints and reformats HTML templates for Django, Jinja, Nunjucks and other template languages | djLint |
 | [cppcheck](https://github.com/randomcontainers/cppcheck) | Finds bugs and undefined behavior in C and C++ code by static analysis | Cppcheck |
+| [ast-grep](https://github.com/randomcontainers/ast-grep) | Searches, lints and rewrites code with patterns that match its syntax tree | ast-grep |
 | [protoc](https://github.com/randomcontainers/protoc) | Generates code from Protocol Buffers .proto files | protoc |
 | [thrift](https://github.com/randomcontainers/thrift) | Generates code from Apache Thrift IDL files and checks them for breaking changes | Apache Thrift compiler |
 | [duckdb](https://github.com/randomcontainers/duckdb) | Runs SQL queries on CSV, Parquet and JSON files and on DuckDB databases | DuckDB |
 | [postgresql-client](https://github.com/randomcontainers/postgresql-client) | Runs SQL on PostgreSQL servers with psql, and backs up and restores databases | PostgreSQL client tools |
 | [pgcli](https://github.com/randomcontainers/pgcli) | Queries PostgreSQL databases with auto-completion and syntax highlighting, interactively or from SQL files | pgcli, PostgreSQL client tools |
+| [goose](https://github.com/randomcontainers/goose) | Applies and rolls back SQL migrations on PostgreSQL, MySQL, SQLite, SQL Server, ClickHouse and other databases | goose (pressly/goose) |
 | [lnav](https://github.com/randomcontainers/lnav) | Views, merges and searches log files and queries them with SQL, in the terminal or from scripts | lnav |
 | [opentofu](https://github.com/randomcontainers/opentofu) | Plans and applies infrastructure changes written in the OpenTofu language | OpenTofu, Git, OpenSSH client |
+| [terragrunt](https://github.com/randomcontainers/terragrunt) | Runs OpenTofu across many units of infrastructure code in dependency order, with configuration shared through includes and stacks | Terragrunt, OpenTofu, Git, OpenSSH client |
+| [doctl](https://github.com/randomcontainers/doctl) | Manages Droplets, Kubernetes clusters, databases and other DigitalOcean resources | doctl, OpenSSH client |
 
 ### Files and networks
 
@@ -72,15 +82,19 @@ randomcontainers builds up-to-date container images for open-source software, st
 | [7zip](https://github.com/randomcontainers/7zip) | Creates and extracts 7z, zip, tar and many other archives | 7-Zip |
 | [ugrep](https://github.com/randomcontainers/ugrep) | Searches files, archives and compressed files, and the text of PDF files | ugrep, Poppler |
 | [yara](https://github.com/randomcontainers/yara) | Scans files for malware and other content described by YARA rules | YARA, 7-Zip |
+| [yara-x](https://github.com/randomcontainers/yara-x) | Scans files with YARA rules using YARA-X, the successor of YARA, and compiles and formats rule files | YARA-X, 7-Zip |
 | [sleuthkit](https://github.com/randomcontainers/sleuthkit) | Lists, extracts and recovers files, including deleted ones, from disk images, and builds file system timelines | The Sleuth Kit |
 | [rsync](https://github.com/randomcontainers/rsync) | Copies and synchronizes files, sending only what changed | rsync |
+| [azcopy](https://github.com/randomcontainers/azcopy) | Copies files to and from Azure Storage, and from Amazon S3 and Google Cloud Storage into Azure Blob Storage | AzCopy |
 | [openssh-client](https://github.com/randomcontainers/openssh-client) | Logs in to SSH servers, copies files with scp and sftp, and manages keys | OpenSSH client |
 | [iperf3](https://github.com/randomcontainers/iperf3) | Measures network throughput between two hosts | iperf3 |
 | [fio](https://github.com/randomcontainers/fio) | Measures the bandwidth, IOPS and latency of disks, file systems and storage volumes | fio |
 | [nmap](https://github.com/randomcontainers/nmap) | Discovers hosts and services and scans ports, with Ncat and Nping | Nmap |
+| [fping](https://github.com/randomcontainers/fping) | Pings many hosts at once and reports which of them answer | fping |
 | [dig](https://github.com/randomcontainers/dig) | Queries DNS servers and sends dynamic updates | BIND 9 client tools |
 | [tcpdump](https://github.com/randomcontainers/tcpdump) | Captures and decodes network packets | tcpdump |
 | [tshark](https://github.com/randomcontainers/tshark) | Captures and decodes network traffic with Wireshark's dissectors, without the GUI | TShark, tcpdump |
+| [snort3](https://github.com/randomcontainers/snort3) | Runs Snort intrusion detection rules against packet captures and live traffic | Snort 3 |
 | [sipp](https://github.com/randomcontainers/sipp) | Places and answers SIP calls from XML scenarios, for load and functional tests of VoIP servers | SIPp |
 | [openssl](https://github.com/randomcontainers/openssl) | Makes keys and certificates and tests TLS connections | OpenSSL |
 | [gnupg](https://github.com/randomcontainers/gnupg) | Encrypts, signs and verifies files with OpenPGP and S/MIME keys | GnuPG |
@@ -89,10 +103,11 @@ randomcontainers builds up-to-date container images for open-source software, st
 
 | Image | What it does | `latest` includes |
 |---|---|---|
+| [minimap2](https://github.com/randomcontainers/minimap2) | Aligns long reads, assembly contigs, RNA and short reads to a reference genome | Minimap2, Samtools, bgzip, tabix |
 | [samtools](https://github.com/randomcontainers/samtools) | Sorts, indexes and converts aligned sequencing reads in SAM, BAM and CRAM files | Samtools, BCFtools, bgzip, tabix |
 | [bcftools](https://github.com/randomcontainers/bcftools) | Calls, filters, merges and queries genetic variants in VCF and BCF files | BCFtools, bgzip, tabix |
 
-The default images that add other tools are also published under their own names, with the same contents and no slim tags: `yt-dlp-ffmpeg`, `streamlink-ffmpeg`, `mediainfo-ffmpeg`, `mkvtoolnix-ffmpeg-mediainfo`, `whisper-cpp-ffmpeg`, `vmaf-ffmpeg`, `audiowaveform-ffmpeg`, `srt-ffmpeg`, `shaka-packager-ffmpeg`, `fluidsynth-ffmpeg`, `imagemagick-ghostscript`, `exiftool-imagemagick`, `jpegoptim-imagemagick`, `libjpeg-turbo-exiftool`, `libheif-exiftool`, `gifsicle-ffmpeg`, `qpdf-ghostscript`, `tesseract-poppler`, `weasyprint-qpdf`, `doxygen-graphviz`, `sphinx-graphviz`, `pgcli-postgresql-client`, `opentofu-openssh-client`, `ugrep-poppler`, `yara-7zip`, `tshark-tcpdump` and `samtools-bcftools`. `check-jsonschema-yamllint` is published the same way but is not a default image: it adds yamllint to check-jsonschema. Where a default image adds another tool from this list, it is that tool's `slim` build: ImageMagick in `exiftool` and `jpegoptim`, for example, has no Ghostscript.
+The default images that add other tools are also published under their own names, with the same contents and no slim tags: `yt-dlp-ffmpeg`, `streamlink-ffmpeg`, `mediainfo-ffmpeg`, `mkvtoolnix-ffmpeg-mediainfo`, `whisper-cpp-ffmpeg`, `vmaf-ffmpeg`, `audiowaveform-ffmpeg`, `srt-ffmpeg`, `shaka-packager-ffmpeg`, `fluidsynth-ffmpeg`, `imagemagick-ghostscript`, `exiftool-imagemagick`, `jpegoptim-imagemagick`, `libjpeg-turbo-exiftool`, `libheif-exiftool`, `gifsicle-ffmpeg`, `qpdf-ghostscript`, `tesseract-poppler`, `weasyprint-qpdf`, `doxygen-graphviz`, `sphinx-graphviz`, `pgcli-postgresql-client`, `opentofu-openssh-client`, `terragrunt-opentofu-openssh-client`, `doctl-openssh-client`, `ugrep-poppler`, `yara-7zip`, `yara-x-7zip`, `tshark-tcpdump`, `minimap2-samtools` and `samtools-bcftools`. `check-jsonschema-yamllint` is published the same way but is not a default image: it adds yamllint to check-jsonschema. Where a default image adds another tool from this list, it is that tool's `slim` build: ImageMagick in `exiftool` and `jpegoptim`, for example, has no Ghostscript.
 
 ## Pulling
 
