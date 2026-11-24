@@ -117,6 +117,8 @@ The images are published to the GitHub Container Registry as `ghcr.io/randomcont
 docker pull ghcr.io/randomcontainers/yt-dlp
 ```
 
+The images run in UTC. Images built since November 2026 include the time zone database, so `-e TZ=Europe/Berlin` or any other zone name sets local time.
+
 ## Default and slim
 
 `latest` is the tool plus what it most often needs, so common tasks work without extra setup. `slim` is the tool and its own runtime dependencies only, for building your own image on a base that stays up to date. Tools that need nothing extra, such as FFmpeg, Ghostscript and Nmap, have the same image under `latest` and `slim`.
