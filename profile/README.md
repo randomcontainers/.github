@@ -138,6 +138,15 @@ gh attestation verify oci://ghcr.io/randomcontainers/<name>:<tag> \
   --repo randomcontainers/<name> --signer-repo randomcontainers/ci
 ```
 
+Images published since November 2026 also have a keyless cosign signature from the same workflow, for admission controllers that check cosign signatures. Tags last built before then have only the attestation.
+
+```sh
+cosign verify ghcr.io/randomcontainers/<name>:<tag> \
+  --certificate-identity https://github.com/randomcontainers/ci/.github/workflows/build.yml@refs/tags/v1 \
+  --certificate-oidc-issuer https://token.actions.githubusercontent.com \
+  --certificate-github-workflow-repository randomcontainers/<name>
+```
+
 ## Request a tool
 
 To suggest a tool, use the [Request a tool](https://github.com/randomcontainers/.github/issues/new?template=tool-request.yml) form. [CONTRIBUTING.md](https://github.com/randomcontainers/.github/blob/main/CONTRIBUTING.md) describes what makes a good fit and how packages are built.

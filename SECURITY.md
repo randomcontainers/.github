@@ -36,3 +36,14 @@ gh attestation verify oci://ghcr.io/randomcontainers/<name>:<tag> \
 ```
 
 `--repo` is the repository the image is built in, which has the image's name. The attestation is signed by the shared build workflow in [randomcontainers/ci](https://github.com/randomcontainers/ci), so the check fails without `--signer-repo randomcontainers/ci`.
+
+Images published since November 2026 are also signed with cosign by the same workflow, using Sigstore keyless signing. Tags last built before then have only the attestation. The certificate names the workflow, and `--certificate-github-workflow-repository` checks the repository the image is built in:
+
+```sh
+cosign verify ghcr.io/randomcontainers/<name>:<tag> \
+  --certificate-identity https://github.com/randomcontainers/ci/.github/workflows/build.yml@refs/tags/v1 \
+  --certificate-oidc-issuer https://token.actions.githubusercontent.com \
+  --certificate-github-workflow-repository randomcontainers/<name>
+```
+
+Any GitHub repository, public or private, can call the shared workflow and get a certificate with the same identity, so keep the repository check, or limit the policy to `ghcr.io/randomcontainers/` images.
