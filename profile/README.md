@@ -63,6 +63,8 @@ randomcontainers builds up-to-date container images for open-source software, st
 | [clang-format](https://github.com/randomcontainers/clang-format) | Formats C, C++, Java, JavaScript and other source code to a configured style | clang-format |
 | [djlint](https://github.com/randomcontainers/djlint) | Lints and reformats HTML templates for Django, Jinja, Nunjucks and other template languages | djLint |
 | [cppcheck](https://github.com/randomcontainers/cppcheck) | Finds bugs and undefined behavior in C and C++ code by static analysis | Cppcheck |
+| [lizard](https://github.com/randomcontainers/lizard) | Measures the cyclomatic complexity, length and parameter count of functions in C, C++, Java, Python and over 20 other languages | Lizard, Cppcheck |
+| [cloc](https://github.com/randomcontainers/cloc) | Counts blank, comment and code lines in source files, archives and git commits, and the lines that changed between two versions | cloc |
 | [ast-grep](https://github.com/randomcontainers/ast-grep) | Searches, lints and rewrites code with patterns that match its syntax tree | ast-grep |
 | [protoc](https://github.com/randomcontainers/protoc) | Generates code from Protocol Buffers .proto files | protoc |
 | [thrift](https://github.com/randomcontainers/thrift) | Generates code from Apache Thrift IDL files and checks them for breaking changes | Apache Thrift compiler |
@@ -70,6 +72,7 @@ randomcontainers builds up-to-date container images for open-source software, st
 | [postgresql-client](https://github.com/randomcontainers/postgresql-client) | Runs SQL on PostgreSQL servers with psql, and backs up and restores databases | PostgreSQL client tools |
 | [pgcli](https://github.com/randomcontainers/pgcli) | Queries PostgreSQL databases with auto-completion and syntax highlighting, interactively or from SQL files | pgcli, PostgreSQL client tools |
 | [goose](https://github.com/randomcontainers/goose) | Applies and rolls back SQL migrations on PostgreSQL, MySQL, SQLite, SQL Server, ClickHouse and other databases | goose (pressly/goose) |
+| [squawk](https://github.com/randomcontainers/squawk) | Lints PostgreSQL migrations for statements that lock or rewrite tables or break running clients, and formats SQL | squawk |
 | [lnav](https://github.com/randomcontainers/lnav) | Views, merges and searches log files and queries them with SQL, in the terminal or from scripts | lnav |
 | [opentofu](https://github.com/randomcontainers/opentofu) | Plans and applies infrastructure changes written in the OpenTofu language | OpenTofu, Git, OpenSSH client |
 | [terragrunt](https://github.com/randomcontainers/terragrunt) | Runs OpenTofu across many units of infrastructure code in dependency order, with configuration shared through includes and stacks | Terragrunt, OpenTofu, Git, OpenSSH client |
@@ -80,9 +83,11 @@ randomcontainers builds up-to-date container images for open-source software, st
 | Image | What it does | `latest` includes |
 |---|---|---|
 | [7zip](https://github.com/randomcontainers/7zip) | Creates and extracts 7z, zip, tar and many other archives | 7-Zip |
+| [zstd](https://github.com/randomcontainers/zstd) | Compresses and decompresses .zst files, trains dictionaries and makes binary patches | Zstandard |
 | [ugrep](https://github.com/randomcontainers/ugrep) | Searches files, archives and compressed files, and the text of PDF files | ugrep, Poppler |
 | [yara](https://github.com/randomcontainers/yara) | Scans files for malware and other content described by YARA rules | YARA, 7-Zip |
 | [yara-x](https://github.com/randomcontainers/yara-x) | Scans files with YARA rules using YARA-X, the successor of YARA, and compiles and formats rule files | YARA-X, 7-Zip |
+| [par2cmdline](https://github.com/randomcontainers/par2cmdline) | Creates PAR2 recovery files and uses them to verify and repair damaged or missing files | par2cmdline, 7-Zip |
 | [sleuthkit](https://github.com/randomcontainers/sleuthkit) | Lists, extracts and recovers files, including deleted ones, from disk images, and builds file system timelines | The Sleuth Kit |
 | [rsync](https://github.com/randomcontainers/rsync) | Copies and synchronizes files, sending only what changed | rsync |
 | [azcopy](https://github.com/randomcontainers/azcopy) | Copies files to and from Azure Storage, and from Amazon S3 and Google Cloud Storage into Azure Blob Storage | AzCopy |
@@ -90,6 +95,7 @@ randomcontainers builds up-to-date container images for open-source software, st
 | [iperf3](https://github.com/randomcontainers/iperf3) | Measures network throughput between two hosts | iperf3 |
 | [fio](https://github.com/randomcontainers/fio) | Measures the bandwidth, IOPS and latency of disks, file systems and storage volumes | fio |
 | [nmap](https://github.com/randomcontainers/nmap) | Discovers hosts and services and scans ports, with Ncat and Nping | Nmap |
+| [sslscan](https://github.com/randomcontainers/sslscan) | Lists the TLS versions, cipher suites and key exchange groups a server accepts, and checks its certificate | sslscan, Nmap |
 | [fping](https://github.com/randomcontainers/fping) | Pings many hosts at once and reports which of them answer | fping |
 | [dig](https://github.com/randomcontainers/dig) | Queries DNS servers and sends dynamic updates | BIND 9 client tools |
 | [tcpdump](https://github.com/randomcontainers/tcpdump) | Captures and decodes network packets | tcpdump |
@@ -108,7 +114,7 @@ randomcontainers builds up-to-date container images for open-source software, st
 | [samtools](https://github.com/randomcontainers/samtools) | Sorts, indexes and converts aligned sequencing reads in SAM, BAM and CRAM files | Samtools, BCFtools, bgzip, tabix |
 | [bcftools](https://github.com/randomcontainers/bcftools) | Calls, filters, merges and queries genetic variants in VCF and BCF files | BCFtools, bgzip, tabix |
 
-The default images that add other tools are also published under their own names, with the same contents and no slim tags: `yt-dlp-ffmpeg`, `streamlink-ffmpeg`, `mediainfo-ffmpeg`, `mkvtoolnix-ffmpeg-mediainfo`, `whisper-cpp-ffmpeg`, `vmaf-ffmpeg`, `audiowaveform-ffmpeg`, `srt-ffmpeg`, `shaka-packager-ffmpeg`, `fluidsynth-ffmpeg`, `imagemagick-ghostscript`, `exiftool-imagemagick`, `jpegoptim-imagemagick`, `libjpeg-turbo-exiftool`, `libheif-exiftool`, `gifsicle-ffmpeg`, `qpdf-ghostscript`, `tesseract-poppler`, `weasyprint-qpdf`, `doxygen-graphviz`, `sphinx-graphviz`, `pgcli-postgresql-client`, `opentofu-openssh-client`, `terragrunt-opentofu-openssh-client`, `doctl-openssh-client`, `ugrep-poppler`, `yara-7zip`, `yara-x-7zip`, `tshark-tcpdump`, `minimap2-samtools`, `samtools-bcftools` and `imessage-exporter-imagemagick-ffmpeg`. `check-jsonschema-yamllint` is published the same way but is not a default image: it adds yamllint to check-jsonschema. Where a default image adds another tool from this list, it is that tool's `slim` build: ImageMagick in `exiftool`, `jpegoptim` and `imessage-exporter`, for example, has no Ghostscript.
+The default images that add other tools are also published under their own names, with the same contents and no slim tags: `yt-dlp-ffmpeg`, `streamlink-ffmpeg`, `mediainfo-ffmpeg`, `mkvtoolnix-ffmpeg-mediainfo`, `whisper-cpp-ffmpeg`, `vmaf-ffmpeg`, `audiowaveform-ffmpeg`, `srt-ffmpeg`, `shaka-packager-ffmpeg`, `fluidsynth-ffmpeg`, `imagemagick-ghostscript`, `exiftool-imagemagick`, `jpegoptim-imagemagick`, `libjpeg-turbo-exiftool`, `libheif-exiftool`, `gifsicle-ffmpeg`, `qpdf-ghostscript`, `tesseract-poppler`, `weasyprint-qpdf`, `doxygen-graphviz`, `sphinx-graphviz`, `pgcli-postgresql-client`, `opentofu-openssh-client`, `terragrunt-opentofu-openssh-client`, `doctl-openssh-client`, `ugrep-poppler`, `yara-7zip`, `yara-x-7zip`, `tshark-tcpdump`, `minimap2-samtools`, `samtools-bcftools`, `imessage-exporter-imagemagick-ffmpeg`, `lizard-cppcheck`, `par2cmdline-7zip` and `sslscan-nmap`. `check-jsonschema-yamllint` is published the same way but is not a default image: it adds yamllint to check-jsonschema. Where a default image adds another tool from this list, it is that tool's `slim` build: ImageMagick in `exiftool`, `jpegoptim` and `imessage-exporter`, for example, has no Ghostscript.
 
 ## Pulling
 
