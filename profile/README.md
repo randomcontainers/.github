@@ -32,6 +32,7 @@ randomcontainers builds up-to-date container images for open-source software, st
 | [resvg](https://github.com/randomcontainers/resvg) | Renders SVG files to PNG, and converts SVG text to paths with usvg | resvg, usvg |
 | [librsvg](https://github.com/randomcontainers/librsvg) | Converts SVG files to PNG, PDF, PostScript and SVG | rsvg-convert |
 | [dcmtk](https://github.com/randomcontainers/dcmtk) | Reads, converts, compresses and renders DICOM medical images, and sends and receives them over the DICOM network protocol | DCMTK |
+| [gdcm](https://github.com/randomcontainers/gdcm) | Converts DICOM files between transfer syntaxes, including JPEG 2000 and JPEG-LS, and dumps, de-identifies and sends them | GDCM |
 
 ### PDF and documents
 
@@ -62,6 +63,7 @@ randomcontainers builds up-to-date container images for open-source software, st
 | [vale](https://github.com/randomcontainers/vale) | Checks prose in Markdown, HTML and code comments against your style rules (styles not included) | Vale |
 | [clang-format](https://github.com/randomcontainers/clang-format) | Formats C, C++, Java, JavaScript and other source code to a configured style | clang-format |
 | [djlint](https://github.com/randomcontainers/djlint) | Lints and reformats HTML templates for Django, Jinja, Nunjucks and other template languages | djLint |
+| [copier](https://github.com/randomcontainers/copier) | Generates projects from templates in Git repositories or local directories, and updates them when the template changes | Copier, Git, OpenSSH client |
 | [cppcheck](https://github.com/randomcontainers/cppcheck) | Finds bugs and undefined behavior in C and C++ code by static analysis | Cppcheck |
 | [lizard](https://github.com/randomcontainers/lizard) | Measures the cyclomatic complexity, length and parameter count of functions in C, C++, Java, Python and over 20 other languages | Lizard, Cppcheck |
 | [cloc](https://github.com/randomcontainers/cloc) | Counts blank, comment and code lines in source files, archives and git commits, and the lines that changed between two versions | cloc |
@@ -99,6 +101,7 @@ randomcontainers builds up-to-date container images for open-source software, st
 | [fping](https://github.com/randomcontainers/fping) | Pings many hosts at once and reports which of them answer | fping |
 | [dig](https://github.com/randomcontainers/dig) | Queries DNS servers and sends dynamic updates | BIND 9 client tools |
 | [tcpdump](https://github.com/randomcontainers/tcpdump) | Captures and decodes network packets | tcpdump |
+| [tcpreplay](https://github.com/randomcontainers/tcpreplay) | Replays capture files onto a network interface, and rewrites, splits and inspects them | Tcpreplay, tcpdump |
 | [tshark](https://github.com/randomcontainers/tshark) | Captures and decodes network traffic with Wireshark's dissectors, without the GUI | TShark, tcpdump |
 | [snort3](https://github.com/randomcontainers/snort3) | Runs Snort intrusion detection rules against packet captures and live traffic | Snort 3 |
 | [sipp](https://github.com/randomcontainers/sipp) | Places and answers SIP calls from XML scenarios, for load and functional tests of VoIP servers | SIPp |
@@ -110,11 +113,12 @@ randomcontainers builds up-to-date container images for open-source software, st
 
 | Image | What it does | `latest` includes |
 |---|---|---|
+| [bowtie2](https://github.com/randomcontainers/bowtie2) | Aligns short sequencing reads to a reference genome and builds and inspects its indexes | Bowtie 2, Samtools, bgzip, tabix |
 | [minimap2](https://github.com/randomcontainers/minimap2) | Aligns long reads, assembly contigs, RNA and short reads to a reference genome | Minimap2, Samtools, bgzip, tabix |
 | [samtools](https://github.com/randomcontainers/samtools) | Sorts, indexes and converts aligned sequencing reads in SAM, BAM and CRAM files | Samtools, BCFtools, bgzip, tabix |
 | [bcftools](https://github.com/randomcontainers/bcftools) | Calls, filters, merges and queries genetic variants in VCF and BCF files | BCFtools, bgzip, tabix |
 
-The default images that add other tools are also published under their own names, with the same contents and no slim tags: `yt-dlp-ffmpeg`, `streamlink-ffmpeg`, `mediainfo-ffmpeg`, `mkvtoolnix-ffmpeg-mediainfo`, `whisper-cpp-ffmpeg`, `vmaf-ffmpeg`, `audiowaveform-ffmpeg`, `srt-ffmpeg`, `shaka-packager-ffmpeg`, `fluidsynth-ffmpeg`, `imagemagick-ghostscript`, `exiftool-imagemagick`, `jpegoptim-imagemagick`, `libjpeg-turbo-exiftool`, `libheif-exiftool`, `gifsicle-ffmpeg`, `qpdf-ghostscript`, `tesseract-poppler`, `weasyprint-qpdf`, `doxygen-graphviz`, `sphinx-graphviz`, `pgcli-postgresql-client`, `opentofu-openssh-client`, `terragrunt-opentofu-openssh-client`, `doctl-openssh-client`, `ugrep-poppler`, `yara-7zip`, `yara-x-7zip`, `tshark-tcpdump`, `minimap2-samtools`, `samtools-bcftools`, `imessage-exporter-imagemagick-ffmpeg`, `lizard-cppcheck`, `par2cmdline-7zip` and `sslscan-nmap`. `check-jsonschema-yamllint` is published the same way but is not a default image: it adds yamllint to check-jsonschema. Where a default image adds another tool from this list, it is that tool's `slim` build: ImageMagick in `exiftool`, `jpegoptim` and `imessage-exporter`, for example, has no Ghostscript.
+The default images that add other tools are also published under their own names, with the same contents and no slim tags: `yt-dlp-ffmpeg`, `streamlink-ffmpeg`, `mediainfo-ffmpeg`, `mkvtoolnix-ffmpeg-mediainfo`, `whisper-cpp-ffmpeg`, `vmaf-ffmpeg`, `audiowaveform-ffmpeg`, `srt-ffmpeg`, `shaka-packager-ffmpeg`, `fluidsynth-ffmpeg`, `imagemagick-ghostscript`, `exiftool-imagemagick`, `jpegoptim-imagemagick`, `libjpeg-turbo-exiftool`, `libheif-exiftool`, `gifsicle-ffmpeg`, `qpdf-ghostscript`, `tesseract-poppler`, `weasyprint-qpdf`, `doxygen-graphviz`, `sphinx-graphviz`, `pgcli-postgresql-client`, `opentofu-openssh-client`, `terragrunt-opentofu-openssh-client`, `doctl-openssh-client`, `copier-openssh-client`, `ugrep-poppler`, `yara-7zip`, `yara-x-7zip`, `tshark-tcpdump`, `tcpreplay-tcpdump`, `bowtie2-samtools`, `minimap2-samtools`, `samtools-bcftools`, `imessage-exporter-imagemagick-ffmpeg`, `lizard-cppcheck`, `par2cmdline-7zip` and `sslscan-nmap`. `check-jsonschema-yamllint` is published the same way but is not a default image: it adds yamllint to check-jsonschema. Where a default image adds another tool from this list, it is that tool's `slim` build: ImageMagick in `exiftool`, `jpegoptim` and `imessage-exporter`, for example, has no Ghostscript.
 
 ## Pulling
 
