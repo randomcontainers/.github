@@ -14,6 +14,8 @@ randomcontainers builds up-to-date container images for open-source software, st
 | [whisper-cpp](https://github.com/randomcontainers/whisper-cpp) | Transcribes and translates speech on the CPU (models not included) | whisper.cpp, FFmpeg |
 | [vmaf](https://github.com/randomcontainers/vmaf) | Scores the quality of an encoded video against its source | VMAF, FFmpeg |
 | [audiowaveform](https://github.com/randomcontainers/audiowaveform) | Generates waveform data and images from audio files | audiowaveform, FFmpeg |
+| [ffmpeg-normalize](https://github.com/randomcontainers/ffmpeg-normalize) | Brings audio files and the sound of videos to the same loudness | ffmpeg-normalize, FFmpeg |
+| [sox-ng](https://github.com/randomcontainers/sox-ng) | Converts and edits audio files, with effects, resampling, loudness and spectrograms | SoX_ng, FFmpeg |
 | [srt](https://github.com/randomcontainers/srt) | Streams live video, sends files and tunnels TCP over SRT | SRT tools, FFmpeg |
 | [shaka-packager](https://github.com/randomcontainers/shaka-packager) | Packages and encrypts video, audio and subtitles for DASH and HLS streaming | Shaka Packager, FFmpeg |
 | [fluidsynth](https://github.com/randomcontainers/fluidsynth) | Renders MIDI files to WAV, FLAC, MP3 and other audio formats with SoundFont instruments (SoundFonts not included) | FluidSynth, FFmpeg |
@@ -58,12 +60,15 @@ randomcontainers builds up-to-date container images for open-source software, st
 | [tombi](https://github.com/randomcontainers/tombi) | Formats and lints TOML files, with the Cargo.toml and pyproject.toml schemas built in | Tombi |
 | [jsonnet](https://github.com/randomcontainers/jsonnet) | Evaluates, formats and lints Jsonnet configuration | Jsonnet (Go implementation) |
 | [libxml2](https://github.com/randomcontainers/libxml2) | Checks, validates, formats and transforms XML files | libxml2, libxslt |
+| [xmlstarlet](https://github.com/randomcontainers/xmlstarlet) | Queries, edits, validates, transforms and formats XML files | XMLStarlet |
 | [codespell](https://github.com/randomcontainers/codespell) | Finds and fixes common misspellings in source code and documentation | codespell |
 | [typos](https://github.com/randomcontainers/typos) | Finds and fixes misspellings in source code, including words inside identifiers | typos |
+| [dos2unix](https://github.com/randomcontainers/dos2unix) | Converts line endings between DOS, Unix and old Mac text files | dos2unix |
 | [vale](https://github.com/randomcontainers/vale) | Checks prose in Markdown, HTML and code comments against your style rules (styles not included) | Vale |
 | [clang-format](https://github.com/randomcontainers/clang-format) | Formats C, C++, Java, JavaScript and other source code to a configured style | clang-format |
 | [djlint](https://github.com/randomcontainers/djlint) | Lints and reformats HTML templates for Django, Jinja, Nunjucks and other template languages | djLint |
 | [copier](https://github.com/randomcontainers/copier) | Generates projects from templates in Git repositories or local directories, and updates them when the template changes | Copier, Git, OpenSSH client |
+| [subversion](https://github.com/randomcontainers/subversion) | Checks out, commits, branches and merges in Subversion repositories, and creates, dumps and mirrors them | Subversion, OpenSSH client |
 | [cppcheck](https://github.com/randomcontainers/cppcheck) | Finds bugs and undefined behavior in C and C++ code by static analysis | Cppcheck |
 | [lizard](https://github.com/randomcontainers/lizard) | Measures the cyclomatic complexity, length and parameter count of functions in C, C++, Java, Python and over 20 other languages | Lizard, Cppcheck |
 | [cloc](https://github.com/randomcontainers/cloc) | Counts blank, comment and code lines in source files, archives and git commits, and the lines that changed between two versions | cloc |
@@ -73,6 +78,7 @@ randomcontainers builds up-to-date container images for open-source software, st
 | [duckdb](https://github.com/randomcontainers/duckdb) | Runs SQL queries on CSV, Parquet and JSON files and on DuckDB databases | DuckDB |
 | [postgresql-client](https://github.com/randomcontainers/postgresql-client) | Runs SQL on PostgreSQL servers with psql, and backs up and restores databases | PostgreSQL client tools |
 | [pgcli](https://github.com/randomcontainers/pgcli) | Queries PostgreSQL databases with auto-completion and syntax highlighting, interactively or from SQL files | pgcli, PostgreSQL client tools |
+| [freetds](https://github.com/randomcontainers/freetds) | Runs SQL and copies tables on Microsoft SQL Server and Sybase ASE with tsql, bsqldb and freebcp | FreeTDS |
 | [goose](https://github.com/randomcontainers/goose) | Applies and rolls back SQL migrations on PostgreSQL, MySQL, SQLite, SQL Server, ClickHouse and other databases | goose (pressly/goose) |
 | [squawk](https://github.com/randomcontainers/squawk) | Lints PostgreSQL migrations for statements that lock or rewrite tables or break running clients, and formats SQL | squawk |
 | [lnav](https://github.com/randomcontainers/lnav) | Views, merges and searches log files and queries them with SQL, in the terminal or from scripts | lnav |
@@ -90,15 +96,19 @@ randomcontainers builds up-to-date container images for open-source software, st
 | [yara](https://github.com/randomcontainers/yara) | Scans files for malware and other content described by YARA rules | YARA, 7-Zip |
 | [yara-x](https://github.com/randomcontainers/yara-x) | Scans files with YARA rules using YARA-X, the successor of YARA, and compiles and formats rule files | YARA-X, 7-Zip |
 | [par2cmdline](https://github.com/randomcontainers/par2cmdline) | Creates PAR2 recovery files and uses them to verify and repair damaged or missing files | par2cmdline, 7-Zip |
+| [xdelta](https://github.com/randomcontainers/xdelta) | Makes compact patches between two versions of a file, and applies, merges and inspects them | xdelta3 |
 | [sleuthkit](https://github.com/randomcontainers/sleuthkit) | Lists, extracts and recovers files, including deleted ones, from disk images, and builds file system timelines | The Sleuth Kit |
 | [rsync](https://github.com/randomcontainers/rsync) | Copies and synchronizes files, sending only what changed | rsync |
 | [azcopy](https://github.com/randomcontainers/azcopy) | Copies files to and from Azure Storage, and from Amazon S3 and Google Cloud Storage into Azure Blob Storage | AzCopy |
+| [httrack](https://github.com/randomcontainers/httrack) | Copies a website to a local folder with working links, and updates the copy later | HTTrack |
 | [openssh-client](https://github.com/randomcontainers/openssh-client) | Logs in to SSH servers, copies files with scp and sftp, and manages keys | OpenSSH client |
+| [openldap-client](https://github.com/randomcontainers/openldap-client) | Searches and changes LDAP directories, including Active Directory, with ldapsearch, ldapmodify and ldappasswd | OpenLDAP client |
 | [iperf3](https://github.com/randomcontainers/iperf3) | Measures network throughput between two hosts | iperf3 |
 | [fio](https://github.com/randomcontainers/fio) | Measures the bandwidth, IOPS and latency of disks, file systems and storage volumes | fio |
 | [nmap](https://github.com/randomcontainers/nmap) | Discovers hosts and services and scans ports, with Ncat and Nping | Nmap |
 | [sslscan](https://github.com/randomcontainers/sslscan) | Lists the TLS versions, cipher suites and key exchange groups a server accepts, and checks its certificate | sslscan, Nmap |
 | [fping](https://github.com/randomcontainers/fping) | Pings many hosts at once and reports which of them answer | fping |
+| [mtr](https://github.com/randomcontainers/mtr) | Traces the route to a host and measures packet loss and latency for every hop | mtr, dig, fping |
 | [dig](https://github.com/randomcontainers/dig) | Queries DNS servers and sends dynamic updates | BIND 9 client tools |
 | [tcpdump](https://github.com/randomcontainers/tcpdump) | Captures and decodes network packets | tcpdump |
 | [tcpreplay](https://github.com/randomcontainers/tcpreplay) | Replays capture files onto a network interface, and rewrites, splits and inspects them | Tcpreplay, tcpdump |
@@ -118,7 +128,7 @@ randomcontainers builds up-to-date container images for open-source software, st
 | [samtools](https://github.com/randomcontainers/samtools) | Sorts, indexes and converts aligned sequencing reads in SAM, BAM and CRAM files | Samtools, BCFtools, bgzip, tabix |
 | [bcftools](https://github.com/randomcontainers/bcftools) | Calls, filters, merges and queries genetic variants in VCF and BCF files | BCFtools, bgzip, tabix |
 
-The default images that add other tools are also published under their own names, with the same contents and no slim tags: `yt-dlp-ffmpeg`, `streamlink-ffmpeg`, `mediainfo-ffmpeg`, `mkvtoolnix-ffmpeg-mediainfo`, `whisper-cpp-ffmpeg`, `vmaf-ffmpeg`, `audiowaveform-ffmpeg`, `srt-ffmpeg`, `shaka-packager-ffmpeg`, `fluidsynth-ffmpeg`, `imagemagick-ghostscript`, `exiftool-imagemagick`, `jpegoptim-imagemagick`, `libjpeg-turbo-exiftool`, `libheif-exiftool`, `gifsicle-ffmpeg`, `qpdf-ghostscript`, `tesseract-poppler`, `weasyprint-qpdf`, `doxygen-graphviz`, `sphinx-graphviz`, `pgcli-postgresql-client`, `opentofu-openssh-client`, `terragrunt-opentofu-openssh-client`, `doctl-openssh-client`, `copier-openssh-client`, `ugrep-poppler`, `yara-7zip`, `yara-x-7zip`, `tshark-tcpdump`, `tcpreplay-tcpdump`, `bowtie2-samtools`, `minimap2-samtools`, `samtools-bcftools`, `imessage-exporter-imagemagick-ffmpeg`, `lizard-cppcheck`, `par2cmdline-7zip` and `sslscan-nmap`. `check-jsonschema-yamllint` is published the same way but is not a default image: it adds yamllint to check-jsonschema. Where a default image adds another tool from this list, it is that tool's `slim` build: ImageMagick in `exiftool`, `jpegoptim` and `imessage-exporter`, for example, has no Ghostscript.
+The default images that add other tools are also published under their own names, with the same contents and no slim tags: `yt-dlp-ffmpeg`, `streamlink-ffmpeg`, `mediainfo-ffmpeg`, `mkvtoolnix-ffmpeg-mediainfo`, `whisper-cpp-ffmpeg`, `vmaf-ffmpeg`, `audiowaveform-ffmpeg`, `srt-ffmpeg`, `shaka-packager-ffmpeg`, `fluidsynth-ffmpeg`, `ffmpeg-normalize-ffmpeg`, `sox-ng-ffmpeg`, `imagemagick-ghostscript`, `exiftool-imagemagick`, `jpegoptim-imagemagick`, `libjpeg-turbo-exiftool`, `libheif-exiftool`, `gifsicle-ffmpeg`, `qpdf-ghostscript`, `tesseract-poppler`, `weasyprint-qpdf`, `doxygen-graphviz`, `sphinx-graphviz`, `pgcli-postgresql-client`, `opentofu-openssh-client`, `terragrunt-opentofu-openssh-client`, `doctl-openssh-client`, `copier-openssh-client`, `subversion-openssh-client`, `ugrep-poppler`, `yara-7zip`, `yara-x-7zip`, `tshark-tcpdump`, `tcpreplay-tcpdump`, `bowtie2-samtools`, `minimap2-samtools`, `samtools-bcftools`, `imessage-exporter-imagemagick-ffmpeg`, `lizard-cppcheck`, `par2cmdline-7zip`, `sslscan-nmap` and `mtr-dig-fping`. `check-jsonschema-yamllint` is published the same way but is not a default image: it adds yamllint to check-jsonschema. Where a default image adds another tool from this list, it is that tool's `slim` build: ImageMagick in `exiftool`, `jpegoptim` and `imessage-exporter`, for example, has no Ghostscript.
 
 ## Pulling
 
