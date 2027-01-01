@@ -63,7 +63,9 @@ randomcontainers builds up-to-date container images for open-source software, st
 | [jsonnet](https://github.com/randomcontainers/jsonnet) | Evaluates, formats and lints Jsonnet configuration | Jsonnet (Go implementation) |
 | [libxml2](https://github.com/randomcontainers/libxml2) | Checks, validates, formats and transforms XML files | libxml2, libxslt |
 | [xmlstarlet](https://github.com/randomcontainers/xmlstarlet) | Queries, edits, validates, transforms and formats XML files | XMLStarlet |
+| [xmlsec1](https://github.com/randomcontainers/xmlsec1) | Signs, verifies, encrypts and decrypts XML files | xmlsec |
 | [codespell](https://github.com/randomcontainers/codespell) | Finds and fixes common misspellings in source code and documentation | codespell |
+| [gettext](https://github.com/randomcontainers/gettext) | Extracts, merges, checks and compiles translation catalogs with xgettext, msgmerge and msgfmt, and fills in templates with envsubst | GNU gettext |
 | [typos](https://github.com/randomcontainers/typos) | Finds and fixes misspellings in source code, including words inside identifiers | typos |
 | [dos2unix](https://github.com/randomcontainers/dos2unix) | Converts line endings between DOS, Unix and old Mac text files | dos2unix |
 | [vale](https://github.com/randomcontainers/vale) | Checks prose in Markdown, HTML and code comments against your style rules (styles not included) | Vale |
@@ -79,6 +81,8 @@ randomcontainers builds up-to-date container images for open-source software, st
 | [protoc](https://github.com/randomcontainers/protoc) | Generates code from Protocol Buffers .proto files | protoc |
 | [thrift](https://github.com/randomcontainers/thrift) | Generates code from Apache Thrift IDL files and checks them for breaking changes | Apache Thrift compiler |
 | [swig](https://github.com/randomcontainers/swig) | Generates the wrapper code that makes C and C++ libraries callable from Python, Java, C#, Go, JavaScript, Ruby and other languages | SWIG |
+| [iverilog](https://github.com/randomcontainers/iverilog) | Compiles and simulates Verilog and SystemVerilog designs | Icarus Verilog |
+| [yosys](https://github.com/randomcontainers/yosys) | Synthesizes Verilog designs into netlists for FPGAs and standard cells | Yosys |
 | [duckdb](https://github.com/randomcontainers/duckdb) | Runs SQL queries on CSV, Parquet and JSON files and on DuckDB databases | DuckDB |
 | [postgresql-client](https://github.com/randomcontainers/postgresql-client) | Runs SQL on PostgreSQL servers with psql, and backs up and restores databases | PostgreSQL client tools |
 | [pgcli](https://github.com/randomcontainers/pgcli) | Queries PostgreSQL databases with auto-completion and syntax highlighting, interactively or from SQL files | pgcli, PostgreSQL client tools |
